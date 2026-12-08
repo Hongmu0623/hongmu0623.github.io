@@ -45,6 +45,20 @@ const CATEGORIES = ["일상", "취미생활", "업무관련"];
 
 const POSTS = [
   {
+    id: "huchuman-youtube-2026-12-08",
+    title: "후추맨 유튜브 개설~!",
+    date: "2026-12-08",
+    category: "일상",
+    tags: ["일상", "후추", "유튜브"],
+    cover: "photos/2026-10-25-huchu.jpg",
+    summary: "사랑하는 후추의 하루를 기록하는 공간입니다~",
+    body: `
+사랑하는 후추의 하루를 기록하는 공간입니다~
+
+찾아오는 주소: [https://www.youtube.com/@shinpyung8703](https://www.youtube.com/@shinpyung8703)
+`,
+  },
+  {
     id: "huchu-flower-2026-11-03",
     title: "꽃을 뜯는 여자 정후추❤️",
     date: "2026-11-03",
