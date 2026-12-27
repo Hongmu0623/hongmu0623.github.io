@@ -45,6 +45,18 @@ const CATEGORIES = ["일상", "취미생활", "업무관련"];
 
 const POSTS = [
   {
+    id: "miyeokguk-2026-12-27",
+    title: "12월 27일 미역국",
+    date: "2026-12-27",
+    category: "일상",
+    tags: ["일상", "음식"],
+    cover: "photos/2026-12-27-miyeokguk.jpg",
+    summary: "오늘 끓인 소고기 미역국 ㅎㅎ",
+    body: `
+오늘 끓인 소고기 미역국 ㅎㅎ
+`,
+  },
+  {
     id: "huchuman-youtube-2026-12-08",
     title: "후추맨 유튜브 개설~!",
     date: "2026-12-08",
